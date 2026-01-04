@@ -1,0 +1,14 @@
+com\mycompany\pert6_muhammadaryo\repositories\MahasiswaRepository.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView$2.class
+com\mycompany\pert6_muhammadaryo\aspects\LoggingServiceAspect.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView$4.class
+com\mycompany\pert6_muhammadaryo\models\MahasiswaModelTable.class
+com\mycompany\pert6_muhammadaryo\SpringBootApp.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView$1.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView$5.class
+com\mycompany\pert6_muhammadaryo\services\MahasiswaService.class
+com\mycompany\pert6_muhammadaryo\models\MahasiswaModel.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView.class
+com\mycompany\pert6_muhammadaryo\utils\DatabaseConnection.class
+com\mycompany\pert6_muhammadaryo\controllers\MahasiswaController.class
+com\mycompany\pert6_muhammadaryo\views\MahasiswaView$3.class
